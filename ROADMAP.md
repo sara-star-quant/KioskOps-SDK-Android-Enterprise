@@ -503,7 +503,7 @@ documentation items carried over from v1.3.
 Order of work: the portable core lands before the iOS target, so Android
 behavior and its public API are settled before a second runtime depends on them.
 
-Status: the 1.7.0 tag shipped the audit chain core as `kioskops-verify` (JVM, Android, iOS) with golden vectors on every target. The unchecked items below are not in that tag.
+Status: the 1.7.0 tag shipped the audit chain core as `kioskops-verify` (JVM, Android, iOS) with golden vectors on every target. The unchecked items below are not in that tag and continue in 1.7.x.
 
 ### Platform
 - [ ] Kotlin Multiplatform common module carved out of core (audit chain core shipped as `kioskops-verify` in 1.7.0; validation, PII, anomaly, sync and policy still to move)
