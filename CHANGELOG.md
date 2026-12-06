@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-06
+
+The audit chain core moves into its own module, `kioskops-verify`, built for JVM, Android and iOS, and the SDK behaves as in 1.6.1. Update; no action is needed. The iOS runtime of the SDK itself is not in this release: only the audit chain core builds for iOS.
+
+### Upgrade notes
+
+- **The SDK now depends on `com.sarastarquant.kioskops:kioskops-verify`.** Gradle resolves it with the SDK; a build that does not use Gradle metadata sees an empty root pom for it. `AuditCheckpoint` ships from that module with the same package and class name, so source and binary callers are unaffected.
+- **`AuditChainCore.verifyCheckpointSignature` takes a `SignatureVerifier`** instead of a `DeviceAttestationProvider`. It is not public API of the SDK; only code that reached into the core is affected.
+
+### Changed
+
+- **Golden vectors run on JVM, Android and the iOS simulator** from one JSON file, pinning the hash chain format on every target.
+- **CI checks the source license headers and keeps `THIRD_PARTY_NOTICES.md` in step with the runtime classpath**, and refuses licenses outside an allow list.
+- **The release workflow publishes `kioskops-verify` from a macOS job before the SDK.**
+- Build tooling pins `opentelemetry-api` and `opentelemetry-context` to 1.68.0 (Dependabot alerts 98 and 99); they reach only the Kotlin Swift export worker and never ship in the AAR.
+- Dependency updates: AGP 9.5.3, Gradle 9.9.3, androidx lifecycle 2.11.1, bouncycastle 1.87, plexus-utils 4.2.0, jazzer 0.30.0, CycloneDX plugin 3.6.1.
+
 ## [1.7.0-rc1] - 2026-11-25
 
 A pre-release of 1.7.0, not a stable version. The audit chain core moves into its own module, `kioskops-verify`, built for JVM, Android and iOS, and the SDK behaves as in 1.6.1. Try it on a test fleet; production apps stay on 1.6.1 until 1.7.0.
