@@ -199,7 +199,7 @@ findings in the GitHub Release notes.
 
 Results for 1.6.1 (API 36 emulator, upgrade from 1.6.0): upgrade, erase and key replacement passed; 14 of 14 kills left a Valid chain.
 
-Results for 1.7.0-rc1 (API 36 emulator, upgrade from 1.6.0, kioskops-verify carve): upgrade, erase and key replacement passed; 8 of 8 kills left a Valid chain.
+Results for 1.7.0-rc1 (API 36 emulator, upgrade from 1.6.0, kioskops-verify carve): upgrade, erase and key replacement passed; 8 of 8 kills left a Valid chain. 1.7.0 adds only dependency and build-tooling changes since rc1, so the drills were not rerun.
 
 ### In-place upgrade from prior minor
 
