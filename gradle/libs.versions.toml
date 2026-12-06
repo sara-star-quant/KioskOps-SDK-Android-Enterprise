@@ -1,5 +1,5 @@
 [versions]
-agp = "9.5.2"
+agp = "9.5.3"
 ksp = "2.3.14"
 kotlin = "2.4.21"
 serializationJson = "1.13.0"
