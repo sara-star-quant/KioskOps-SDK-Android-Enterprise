@@ -69,6 +69,14 @@ subprojects {
       if (requested.group == "org.jsoup") {
         useVersion("1.23.2")
       }
+      // opentelemetry-api arrives only via the Kotlin Swift export worker classpath
+      // (build tooling; absent from releaseRuntimeClasspath, never in the AAR). api and
+      // context ship in lockstep, so pin both.
+      if (requested.group == "io.opentelemetry" &&
+        (requested.name == "opentelemetry-api" || requested.name == "opentelemetry-context")
+      ) {
+        useVersion("1.68.0")
+      }
     }
   }
 }
