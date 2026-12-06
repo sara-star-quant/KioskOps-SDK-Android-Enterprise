@@ -4,7 +4,7 @@ name: Backport
 # "backport release/vX.Y.x". Maintainers add the label; this opens a backport PR against
 # that branch. Manual fallback: git checkout release/vX.Y.x && git cherry-pick <sha>.
 on:
-  pull_request_target:
+  pull_request:
     types: [closed, labeled]
 
 permissions:
