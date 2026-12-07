@@ -8,7 +8,7 @@ buildscript {
   dependencies {
     // Kotlin's ABI dump engine for the public API guard below. Keep in step with `kotlin` in
     // libs.versions.toml. Build tooling only; never in the AAR.
-    classpath("org.jetbrains.kotlin:abi-tools:2.4.21")
+    classpath("org.jetbrains.kotlin:abi-tools:2.5.0")
   }
   configurations.classpath {
     resolutionStrategy.eachDependency {
